@@ -1,0 +1,157 @@
+body{
+    background-color: #C7A228;
+    font-family: "Special Elite", system-ui;
+    padding: 0px;
+    margin: 0px;
+}
+
+.header-wrap {
+    filter: drop-shadow(0px 5px 10px #AA8B25);
+}
+
+header {
+  background-color: #C7A228;
+  height: 150px;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 0px;
+    padding: 0px;
+}
+
+.logo{
+    display: flex;
+    max-height: 50px;
+    gap: 10px;
+    padding-left: 15px;
+    padding-top: 15px;
+}
+
+.nav ul{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    font-size: 25px;
+    padding-right: 15px;
+    padding-top: 15px;
+    color: black;
+}
+
+.nav a {
+    color: black;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: #002C42;
+}
+
+p{
+    position: absolute;
+    bottom: 5px;
+    padding-left: 5px;
+    padding-right: 10px;
+    padding-top: 25px;
+    padding-bottom: 5px;
+    margin: 5px;
+}
+
+.Envelope{
+    position: relative;
+    width: fit-content;
+}
+
+.back{
+    filter: drop-shadow(0px 5px 10px #AA8B25);
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: -1000;
+}
+
+.open{
+    position: absolute;
+    top: 67%;
+    left: 45%;
+    width: 48px;  
+    height: 54px;   
+    background-color: #94AAFF;
+    border: 3px solid #5C72CD;
+    border-style: groove;
+    font-family: "Special Elite", system-ui;
+    border-radius: 3px; 
+    padding-left: 2px;
+    padding-right: 2px;
+    padding-top: 20px;
+    padding-bottom: 2px;
+    cursor: pointer;
+}
+.yellow{
+    background-color: #DDD179;
+    border: 3px solid #CDAF5C; 
+}
+.pink{
+    background-color: #D78BD5;
+    border: 3px solid #CD5C67;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    margin-left: 0.75rem;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 3;
+}
+.hamburger-bar {
+    width: 22px;
+    height: 2px;
+    background: black;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        min-height: 70px;
+        padding: 0.5rem 0.75rem;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        padding-left: 0.75rem;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+    
+    .nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #C7A228;
+        z-index: 4;
+      }
+}
